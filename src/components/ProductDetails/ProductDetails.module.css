@@ -1,0 +1,84 @@
+.page {
+  max-width: 1100px;
+  margin: 2rem auto;
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.page img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #f9f9f9;
+  padding: 1rem;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.info h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.info p {
+  line-height: 1.5;
+  color: #555;
+}
+
+.info strong {
+  font-size: 1.8rem;
+  color: #28a745;
+}
+
+.info button {
+  background-color: #ffc107;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 40px;
+  cursor: pointer;
+  width: fit-content;
+  transition: 0.2s;
+}
+
+.info button:hover {
+  background-color: #e0a800;
+}
+
+.page h3 {
+  grid-column: span 2;
+  margin-top: 2rem;
+  font-size: 1.5rem;
+}
+
+.similar {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 700px) {
+  .page {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+  .page h3, .similar {
+    grid-column: span 1;
+  }
+}
